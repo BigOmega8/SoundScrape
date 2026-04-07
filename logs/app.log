@@ -1,0 +1,10 @@
+2026-02-17 01:10:02,082 - Main - INFO - SoundScrape v4.0 Started
+2026-02-17 01:14:51,516 - YouTubeScraper - INFO - Fetching metadata for: https://www.youtube.com/playlist?list=PLgNJXPPg8YfY28bgDJbTMr8F1omnSwdNz
+2026-02-17 01:14:53,829 - YouTubeScraper - INFO - Playlist 'Fav phonks' found with 32 videos.
+2026-02-17 01:14:53,830 - Main - INFO - Preparing to download 32 tracks to D:\Music
+2026-02-17 01:15:45,768 - YouTubeScraper - ERROR - Download failed for https://www.youtube.com/watch?v=LCepB0j8e5Q: [0;31mERROR:[0m [youtube] LCepB0j8e5Q: Video unavailable. This video is no longer available because the YouTube account associated with this video has been terminated.
+2026-02-17 01:15:56,596 - Main - INFO - Batch Complete. Success: 31 | Failed: 1
+2026-03-02 21:04:43,880 - core.logger - INFO - Ping endpoint was hit. System is breathing
+2026-03-05 12:48:23,354 - core.logger - INFO - Ping endpoint was hit. System is breathing
+2026-03-05 15:06:50,072 - core.logger - INFO - Fetching dummy track list for dummy v1 endpoint
+2026-03-08 12:40:15,539 - core.logger - INFO - The scraping engine has been initialized

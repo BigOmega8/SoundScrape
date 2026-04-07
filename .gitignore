@@ -1,0 +1,16 @@
+# Virtual Environments
+env_soundscrape/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database and State
+data/*.db
+data/*.sqlite3
+
+# Binaries and Executables
+ffmpeg/
+*.exe
