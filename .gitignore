@@ -6,11 +6,16 @@ env/
 # Python Cache
 __pycache__/
 *.pyc
+.env
+cookies.txt
 
 # Database and State
 data/*.db
 data/*.sqlite3
+data/soundscrape.db
 
 # Binaries and Executables
 ffmpeg/
 *.exe
+
+docs/
